@@ -1,0 +1,8 @@
+Alur Komunikasi Antara Client dan Backend
+
+Web App > Http Request > Backend > Database > Return Data > Backend > Return Http Response > Web App
+
+Client : Pengguna atau user yang mengirim request. Baik lewat postman, web app, ataupun mobile app.
+Server : App yang menerima request dari client dan melakukan proses sesuai kebutuhan dan mengembalikan respon.
+Request : Permintaan dari client untuk melakukan sesuatu di server, terdiri dari beberapa komponen seperti body, method, url, header.
+Response : Hasil proses di server yang dikembalikan ke client, biasanya terdiri dari status code, body, header
