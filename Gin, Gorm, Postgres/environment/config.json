@@ -1,0 +1,10 @@
+{
+  "server": {
+    "port": ":9991"
+  },
+  "database": {
+    "postgre": {
+      "url": "postgres://postgres:hizdev123@127.0.0.1:5432/ns?sslmode=disable"
+    }
+  }
+}

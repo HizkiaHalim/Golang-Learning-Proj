@@ -1,0 +1,10 @@
+{
+  "server": {
+    "port": ":8080"
+  },
+  "database": {
+    "postgre": {
+      "url": "postgres://postgres:ardi270897@127.0.0.1:5432/ns?sslmode=disable"
+    }
+  }
+}
