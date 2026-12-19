@@ -1,0 +1,15 @@
+{
+  "server": {
+    "port": ":8080"
+  },
+  "database": {
+    "postgre": {
+      "url": "postgres://postgres:hizdev123@127.0.0.1:5432/ns?sslmode=disable"
+    }
+  },
+  "redis": {
+    "host": "127.0.0.1:6379",
+    "password": "hizdev123",
+    "db": 0
+  }
+}
